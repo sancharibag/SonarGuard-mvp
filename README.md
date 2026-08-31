@@ -1,7 +1,3 @@
-Absolutely — for GitHub, I'd make the README **professional but not overly technical**, so judges immediately understand what the project does, how it works, and how to run it.
-
-Replace your current `README.md` with this:
-
 # SonarGuard 🌊
 
 ### AI-Powered Underwater Marine Debris & Anomaly Detection
